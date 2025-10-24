@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-Time Machine Monitoring</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+
+    <h1>🔧 Machine Monitoring Dashboard</h1>
+    <div class="container">
+        <p>🌡 Temperature: <span id="temperature">--</span> °C</p>
+        <p>📡 Vibration: <span id="vibration">--</span> m/s²</p>
+        <p>⚙ Status: <span id="status" class="status">--</span></p>
+        <p id="alert" class="alert">⚠ Warning: High Temperature or Vibration</p>
+    
+       
+    </div>
+    <div class="chart-container">
+  <canvas id="dataChart"></canvas>
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
